@@ -853,11 +853,11 @@
         "工商银行": 97.28,
         "农村信用社": 1.94,
         "中国农业银行": 530.23,
-        "现金": 63.0
+        "现金": 83.0
       },
-      "total": 2524.98,
+      "total": 2544.98,
       "empty": false,
-      "spend": 64.57
+      "spend": 44.57
     },
     {
       "row": 58,
@@ -868,9 +868,9 @@
         "工商银行": 97.78,
         "农村信用社": 1.94,
         "中国农业银行": 530.23,
-        "现金": 63.0
+        "现金": 83.0
       },
-      "total": 2501.51,
+      "total": 2521.51,
       "empty": false,
       "spend": 23.47
     },
@@ -883,9 +883,9 @@
         "工商银行": 96.78,
         "农村信用社": 1.94,
         "中国农业银行": 530.23,
-        "现金": 63.0
+        "现金": 83.0
       },
-      "total": 2487.55,
+      "total": 2507.55,
       "empty": false,
       "spend": 13.96
     },
@@ -898,9 +898,9 @@
         "工商银行": 37.68,
         "农村信用社": 1.94,
         "中国农业银行": 530.23,
-        "现金": 63.0
+        "现金": 83.0
       },
-      "total": 2416.93,
+      "total": 2436.93,
       "empty": false,
       "spend": 70.62
     },
@@ -913,9 +913,9 @@
         "工商银行": 24.78,
         "农村信用社": 1.94,
         "中国农业银行": 530.23,
-        "现金": 63.0
+        "现金": 83.0
       },
-      "total": 2404.03,
+      "total": 2424.03,
       "empty": false,
       "spend": 12.9
     },
@@ -928,9 +928,9 @@
         "工商银行": 25.78,
         "农村信用社": 1.94,
         "中国农业银行": 530.23,
-        "现金": 63.0
+        "现金": 83.0
       },
-      "total": 2416.67,
+      "total": 2436.67,
       "empty": false,
       "spend": -12.64
     },
@@ -943,11 +943,11 @@
         "工商银行": 26.78,
         "农村信用社": 1.94,
         "中国农业银行": 500.5,
-        "现金": 43.0
+        "现金": 83.0
       },
-      "total": 2346.51,
+      "total": 2386.51,
       "empty": false,
-      "spend": 70.16
+      "spend": 50.16
     },
     {
       "row": 64,
@@ -958,9 +958,9 @@
         "工商银行": 19.98,
         "农村信用社": 1.94,
         "中国农业银行": 405.51,
-        "现金": 43.0
+        "现金": 83.0
       },
-      "total": 2231.76,
+      "total": 2271.76,
       "empty": false,
       "spend": 114.75
     },
@@ -973,11 +973,11 @@
         "工商银行": 19.98,
         "农村信用社": 1.94,
         "中国农业银行": 405.51,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 2200.19,
+      "total": 2220.19,
       "empty": false,
-      "spend": 31.57
+      "spend": 51.57
     },
     {
       "row": 66,
@@ -988,9 +988,9 @@
         "工商银行": 857.2,
         "农村信用社": 1.94,
         "中国农业银行": 405.51,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 3035.98,
+      "total": 3055.98,
       "empty": false,
       "spend": -835.79
     },
@@ -1003,9 +1003,9 @@
         "工商银行": 841.2,
         "农村信用社": 1.94,
         "中国农业银行": 405.51,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 2975.1,
+      "total": 2995.1,
       "empty": false,
       "spend": 60.88
     },
@@ -1018,9 +1018,9 @@
         "工商银行": 828.22,
         "农村信用社": 1.94,
         "中国农业银行": 334.37,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 2879.08,
+      "total": 2899.08,
       "empty": false,
       "spend": 96.02
     },
@@ -1033,9 +1033,9 @@
         "工商银行": 828.22,
         "农村信用社": 1.94,
         "中国农业银行": 334.37,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 2865.51,
+      "total": 2885.51,
       "empty": false,
       "spend": 13.57
     },
@@ -1048,9 +1048,9 @@
         "工商银行": 811.73,
         "农村信用社": 1.94,
         "中国农业银行": 248.64,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 2735.32,
+      "total": 2755.32,
       "empty": false,
       "spend": 130.19
     },
@@ -1063,9 +1063,9 @@
         "工商银行": 798.93,
         "农村信用社": 1.94,
         "中国农业银行": 248.64,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 2668.28,
+      "total": 2688.28,
       "empty": false,
       "spend": 67.04
     },
@@ -1078,9 +1078,9 @@
         "工商银行": 798.93,
         "农村信用社": 1.94,
         "中国农业银行": 283.74,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 2690.38,
+      "total": 2710.38,
       "empty": false,
       "spend": -22.1
     },
@@ -1093,9 +1093,9 @@
         "工商银行": 798.93,
         "农村信用社": 1.94,
         "中国农业银行": 283.74,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 2670.41,
+      "total": 2690.41,
       "empty": false,
       "spend": 19.97
     },
@@ -1108,9 +1108,9 @@
         "工商银行": 798.93,
         "农村信用社": 1.94,
         "中国农业银行": 283.74,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 2624.44,
+      "total": 2644.44,
       "empty": false,
       "spend": 45.97
     },
@@ -1123,9 +1123,9 @@
         "工商银行": 729.55,
         "农村信用社": 1.94,
         "中国农业银行": 283.74,
-        "现金": 43.0
+        "现金": 63.0
       },
-      "total": 2538.18,
+      "total": 2558.18,
       "empty": false,
       "spend": 86.26
     },
@@ -1133,106 +1133,106 @@
       "row": 76,
       "date": "11.14",
       "accounts": {
-        "微信": null,
-        "支付宝": null,
-        "工商银行": null,
-        "农村信用社": null,
-        "中国农业银行": null,
-        "现金": null
+        "微信": 1227.62,
+        "支付宝": 252.36,
+        "工商银行": 729.55,
+        "农村信用社": 1.94,
+        "中国农业银行": 283.74,
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 2558.21,
+      "empty": false,
+      "spend": -0.03
     },
     {
       "row": 77,
       "date": "11.15",
       "accounts": {
-        "微信": null,
-        "支付宝": null,
-        "工商银行": null,
-        "农村信用社": null,
-        "中国农业银行": null,
-        "现金": null
+        "微信": 1195.05,
+        "支付宝": 252.36,
+        "工商银行": 729.55,
+        "农村信用社": 1.94,
+        "中国农业银行": 283.74,
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 2525.64,
+      "empty": false,
+      "spend": 32.57
     },
     {
       "row": 78,
       "date": "11.16",
       "accounts": {
-        "微信": null,
-        "支付宝": null,
-        "工商银行": null,
-        "农村信用社": null,
-        "中国农业银行": null,
-        "现金": null
+        "微信": 2131.09,
+        "支付宝": 252.36,
+        "工商银行": 722.95,
+        "农村信用社": 1.94,
+        "中国农业银行": 283.74,
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 3455.08,
+      "empty": false,
+      "spend": -929.44
     },
     {
       "row": 79,
       "date": "11.17",
       "accounts": {
-        "微信": null,
-        "支付宝": null,
-        "工商银行": null,
-        "农村信用社": null,
-        "中国农业银行": null,
-        "现金": null
+        "微信": 0.0,
+        "支付宝": 252.36,
+        "工商银行": 2082.64,
+        "农村信用社": 1.94,
+        "中国农业银行": 269.04,
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 2668.98,
+      "empty": false,
+      "spend": 786.1
     },
     {
       "row": 80,
       "date": "11.18",
       "accounts": {
-        "微信": null,
-        "支付宝": null,
-        "工商银行": null,
-        "农村信用社": null,
-        "中国农业银行": null,
-        "现金": null
+        "微信": 0.0,
+        "支付宝": 252.36,
+        "工商银行": 2047.04,
+        "农村信用社": 1.94,
+        "中国农业银行": 269.04,
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 2633.38,
+      "empty": false,
+      "spend": 35.6
     },
     {
       "row": 81,
       "date": "11.19",
       "accounts": {
-        "微信": null,
-        "支付宝": null,
-        "工商银行": null,
-        "农村信用社": null,
-        "中国农业银行": null,
-        "现金": null
+        "微信": 0.0,
+        "支付宝": 252.36,
+        "工商银行": 1986.94,
+        "农村信用社": 1.94,
+        "中国农业银行": 269.04,
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 2573.28,
+      "empty": false,
+      "spend": 60.1
     },
     {
       "row": 82,
       "date": "11.20",
       "accounts": {
-        "微信": null,
-        "支付宝": null,
-        "工商银行": null,
-        "农村信用社": null,
-        "中国农业银行": null,
-        "现金": null
+        "微信": 0.0,
+        "支付宝": 252.36,
+        "工商银行": 1973.94,
+        "农村信用社": 1.94,
+        "中国农业银行": 269.04,
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 2560.28,
+      "empty": false,
+      "spend": 13.0
     },
     {
       "row": 83,
@@ -1243,11 +1243,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 2497.28
     },
     {
       "row": 84,
@@ -1258,11 +1258,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 85,
@@ -1273,11 +1273,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 86,
@@ -1288,11 +1288,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 87,
@@ -1303,11 +1303,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 88,
@@ -1318,11 +1318,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 89,
@@ -1333,11 +1333,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 90,
@@ -1348,11 +1348,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 91,
@@ -1363,11 +1363,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 92,
@@ -1378,11 +1378,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 93,
@@ -1393,11 +1393,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 94,
@@ -1408,11 +1408,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 95,
@@ -1423,11 +1423,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 96,
@@ -1438,11 +1438,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 97,
@@ -1453,11 +1453,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 98,
@@ -1468,11 +1468,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 99,
@@ -1483,11 +1483,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 100,
@@ -1498,11 +1498,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 101,
@@ -1513,11 +1513,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 102,
@@ -1528,11 +1528,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 103,
@@ -1543,11 +1543,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 104,
@@ -1558,11 +1558,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 105,
@@ -1573,11 +1573,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 106,
@@ -1588,11 +1588,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 107,
@@ -1603,11 +1603,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 108,
@@ -1618,11 +1618,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 109,
@@ -1633,11 +1633,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 110,
@@ -1648,11 +1648,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 111,
@@ -1663,11 +1663,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 112,
@@ -1678,11 +1678,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 113,
@@ -1693,11 +1693,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 114,
@@ -1708,11 +1708,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 115,
@@ -1723,11 +1723,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 116,
@@ -1738,11 +1738,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 117,
@@ -1753,11 +1753,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 118,
@@ -1768,11 +1768,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 119,
@@ -1783,11 +1783,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 120,
@@ -1798,11 +1798,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 121,
@@ -1813,11 +1813,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 122,
@@ -1828,11 +1828,11 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
       "row": 123,
@@ -1843,30 +1843,30 @@
         "工商银行": null,
         "农村信用社": null,
         "中国农业银行": null,
-        "现金": null
+        "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     }
   ],
   "summary": {
-    "latest_date": "11.13",
-    "latest_row": 75,
-    "total": 2538.18,
+    "latest_date": "12.31",
+    "latest_row": 123,
+    "total": 63.0,
     "accounts": {
-      "微信": 1227.59,
-      "支付宝": 252.36,
-      "工商银行": 729.55,
-      "农村信用社": 1.94,
-      "中国农业银行": 283.74,
-      "现金": 43.0
+      "微信": null,
+      "支付宝": null,
+      "工商银行": null,
+      "农村信用社": null,
+      "中国农业银行": null,
+      "现金": 63.0
     },
-    "week_spend": 340.9,
-    "filled_count": 74,
+    "week_spend": 0.0,
+    "filled_count": 122,
     "row_count": 122,
     "sheet": "2026",
     "year": 2026,
-    "generated_at": "2026-11-13 18:14:00"
+    "generated_at": "2026-11-20 12:44:43"
   }
 }
