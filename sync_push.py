@@ -131,6 +131,12 @@ def _build_payload(path: Path) -> dict:
             spend = num(ws.cell(r, 3 + len(account_keys)).value)
 
             empty = all(v is None for v in accounts.values())
+            # 只拖了「现金」一列（其余账户全空）说明这一天还没开始记，不算有数据，
+            # 否则往下拖的现金会把 latest_date 顶到年底、总额变成几百块。
+            if not empty and all(
+                v is None for k, v in accounts.items() if k != "现金"
+            ):
+                empty = True
             if empty:
                 total = None
                 spend = None
@@ -217,6 +223,38 @@ def _write_if_changed(fname: str, payload: dict) -> bool:
     return True
 
 
+MINI_DATA_DEFAULT = Path(
+    r"C:\Users\33431\XiaomiMiMoProjects\.mimo-sessions\2026\09\24\xlsx\miniprogram\pages\index\data.js"
+)
+
+
+def mini_data_path():
+    """小程序内置快照路径：优先读 mini_path.txt，其次用默认位置。"""
+    cfg = ROOT / "mini_path.txt"
+    if cfg.exists():
+        raw = cfg.read_text(encoding="utf-8").strip()
+        return Path(raw) if raw else None
+    return MINI_DATA_DEFAULT
+
+
+def _update_mini_fallback(payload: dict) -> None:
+    """把最新数据写进小程序的内置快照（断网时兜底用）。失败不影响主流程。"""
+    try:
+        p = mini_data_path()
+        if not p or not p.parent.exists():
+            return
+        text = (
+            "module.exports = "
+            + json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+            + ";\n"
+        )
+        if p.exists() and p.read_text(encoding="utf-8") == text:
+            return
+        p.write_text(text, encoding="utf-8")
+    except OSError:
+        pass
+
+
 def export(book: Path) -> tuple[bool, str]:
     payloads = build_payload(book)
     this_year = dt.date.today().year
@@ -234,6 +272,7 @@ def export(book: Path) -> tuple[bool, str]:
     # data.json = 当年数据，兼容旧链接
     if _write_if_changed("data.json", payloads[current]):
         changed.append("data.json")
+    _update_mini_fallback(payloads[current])
 
     s = payloads[current]["summary"]
     if s["filled_count"]:

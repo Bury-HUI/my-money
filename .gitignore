@@ -5,3 +5,4 @@ watch.pid
 .startup_paths.txt
 __pycache__/
 *.pyc
+mini_path.txt
