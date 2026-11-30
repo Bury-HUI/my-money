@@ -223,9 +223,7 @@ def _write_if_changed(fname: str, payload: dict) -> bool:
     return True
 
 
-MINI_DATA_DEFAULT = Path(
-    r"C:\Users\33431\XiaomiMiMoProjects\.mimo-sessions\2026\09\24\xlsx\miniprogram\pages\index\data.js"
-)
+MINI_DATA_DEFAULT = ROOT.parent / "小程序" / "pages" / "index" / "data.js"
 
 
 def mini_data_path():
