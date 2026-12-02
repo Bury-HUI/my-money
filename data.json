@@ -1410,12 +1410,27 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 1802.12
     },
     {
       "row": 95,
+      "date": "12.02",
+      "accounts": {
+        "微信": 8888.88,
+        "支付宝": 666.66,
+        "工商银行": null,
+        "农村信用社": null,
+        "中国农业银行": null,
+        "现金": null
+      },
+      "total": 9555.54,
+      "empty": false,
+      "spend": -9492.54
+    },
+    {
+      "row": 96,
       "date": "12.3",
       "accounts": {
         "微信": null,
@@ -1425,12 +1440,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 9492.54
     },
     {
-      "row": 96,
+      "row": 97,
       "date": "12.4",
       "accounts": {
         "微信": null,
@@ -1440,12 +1455,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 97,
+      "row": 98,
       "date": "12.5",
       "accounts": {
         "微信": null,
@@ -1455,12 +1470,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 98,
+      "row": 99,
       "date": "12.6",
       "accounts": {
         "微信": null,
@@ -1470,12 +1485,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 99,
+      "row": 100,
       "date": "12.7",
       "accounts": {
         "微信": null,
@@ -1485,12 +1500,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 100,
+      "row": 101,
       "date": "12.8",
       "accounts": {
         "微信": null,
@@ -1500,12 +1515,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 101,
+      "row": 102,
       "date": "12.9",
       "accounts": {
         "微信": null,
@@ -1515,12 +1530,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 102,
+      "row": 103,
       "date": "12.10",
       "accounts": {
         "微信": null,
@@ -1530,12 +1545,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 103,
+      "row": 104,
       "date": "12.11",
       "accounts": {
         "微信": null,
@@ -1545,12 +1560,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 104,
+      "row": 105,
       "date": "12.12",
       "accounts": {
         "微信": null,
@@ -1560,12 +1575,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 105,
+      "row": 106,
       "date": "12.13",
       "accounts": {
         "微信": null,
@@ -1575,12 +1590,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 106,
+      "row": 107,
       "date": "12.14",
       "accounts": {
         "微信": null,
@@ -1590,12 +1605,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 107,
+      "row": 108,
       "date": "12.15",
       "accounts": {
         "微信": null,
@@ -1605,12 +1620,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 108,
+      "row": 109,
       "date": "12.16",
       "accounts": {
         "微信": null,
@@ -1620,12 +1635,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 109,
+      "row": 110,
       "date": "12.17",
       "accounts": {
         "微信": null,
@@ -1635,12 +1650,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 110,
+      "row": 111,
       "date": "12.18",
       "accounts": {
         "微信": null,
@@ -1650,12 +1665,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 111,
+      "row": 112,
       "date": "12.19",
       "accounts": {
         "微信": null,
@@ -1665,12 +1680,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 112,
+      "row": 113,
       "date": "12.20",
       "accounts": {
         "微信": null,
@@ -1680,12 +1695,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 113,
+      "row": 114,
       "date": "12.21",
       "accounts": {
         "微信": null,
@@ -1695,12 +1710,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 114,
+      "row": 115,
       "date": "12.22",
       "accounts": {
         "微信": null,
@@ -1710,12 +1725,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 115,
+      "row": 116,
       "date": "12.23",
       "accounts": {
         "微信": null,
@@ -1725,12 +1740,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 116,
+      "row": 117,
       "date": "12.24",
       "accounts": {
         "微信": null,
@@ -1740,12 +1755,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 117,
+      "row": 118,
       "date": "12.25",
       "accounts": {
         "微信": null,
@@ -1755,12 +1770,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 118,
+      "row": 119,
       "date": "12.26",
       "accounts": {
         "微信": null,
@@ -1770,12 +1785,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 119,
+      "row": 120,
       "date": "12.27",
       "accounts": {
         "微信": null,
@@ -1785,12 +1800,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 120,
+      "row": 121,
       "date": "12.28",
       "accounts": {
         "微信": null,
@@ -1800,12 +1815,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 121,
+      "row": 122,
       "date": "12.29",
       "accounts": {
         "微信": null,
@@ -1815,12 +1830,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 122,
+      "row": 123,
       "date": "12.30",
       "accounts": {
         "微信": null,
@@ -1830,12 +1845,12 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     },
     {
-      "row": 123,
+      "row": 124,
       "date": "12.31",
       "accounts": {
         "微信": null,
@@ -1845,28 +1860,28 @@
         "中国农业银行": null,
         "现金": 63.0
       },
-      "total": null,
-      "empty": true,
-      "spend": null
+      "total": 63.0,
+      "empty": false,
+      "spend": 0.0
     }
   ],
   "summary": {
-    "latest_date": "12.1",
-    "latest_row": 93,
-    "total": 1865.12,
+    "latest_date": "12.31",
+    "latest_row": 124,
+    "total": 63.0,
     "accounts": {
-      "微信": 2.45,
-      "支付宝": 252.36,
-      "工商银行": 1276.43,
-      "农村信用社": 1.94,
-      "中国农业银行": 268.94,
+      "微信": null,
+      "支付宝": null,
+      "工商银行": null,
+      "农村信用社": null,
+      "中国农业银行": null,
       "现金": 63.0
     },
-    "week_spend": 583.18,
-    "filled_count": 92,
-    "row_count": 122,
+    "week_spend": 0.0,
+    "filled_count": 123,
+    "row_count": 123,
     "sheet": "2026",
     "year": 2026,
-    "generated_at": "2026-12-01 15:54:07"
+    "generated_at": "2026-12-02 22:01:08"
   }
 }
