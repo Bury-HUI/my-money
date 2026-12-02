@@ -123,11 +123,27 @@
     return parseInt(m[1], 10) * 100 + parseInt(m[2], 10);
   }
 
+  // 只填了「现金」一列的行 = 还没开始记这一天（多半是往下拖拽的占位），不算有效记录
+  function isMeaningful(r) {
+    if (!r || r.total === null || r.total === undefined) return false;
+    const acc = r.accounts || {};
+    return accountKeys().some((k) => k !== "现金" && acc[k] !== null && acc[k] !== undefined);
+  }
+
+  // 头部展示用的「最新一行」：跳过只有现金的行
+  function effectiveLatest() {
+    const rows = state?.rows || [];
+    for (let i = rows.length - 1; i >= 0; i--) {
+      if (isMeaningful(rows[i])) return rows[i];
+    }
+    return null;
+  }
+
   function visibleRows() {
     if (!state?.rows) return [];
     const q = els.searchInput.value.trim().toLowerCase();
     const list = state.rows.filter((r) => {
-      if (r.total === null || r.total === undefined) return false;
+      if (!isMeaningful(r)) return false;
       if (q && !(r.date || "").toLowerCase().includes(q)) return false;
       return true;
     });
@@ -147,11 +163,23 @@
   function renderSummary() {
     const s = state.summary || {};
     const y = s.year || year;
-    els.latestDate.textContent = s.latest_date ? `· ${y} · ${s.latest_date}` : `· ${y || ""}`;
-    els.totalValue.textContent = `¥ ${money(s.total)}`;
-    els.weekSpend.textContent = `¥ ${money(s.week_spend)}`;
-    els.filledCount.textContent = `${s.filled_count ?? 0} 天`;
-    const accounts = s.accounts || {};
+    // 如果表格里往下拖了占位行，summary 的最新日期可能是假的，用最后一条有效记录兜底
+    const last = effectiveLatest();
+    const useLast = last && last.row !== s.latest_row;
+    const latestDate = useLast ? last.date : s.latest_date;
+    const total = useLast ? last.total : s.total;
+    const accounts = useLast ? last.accounts : s.accounts || {};
+    els.latestDate.textContent = latestDate ? `· ${y} · ${latestDate}` : `· ${y || ""}`;
+    els.totalValue.textContent = `¥ ${money(total)}`;
+    // 统计也跟着有效记录重算，避免占位行把「已记账天数」和「近 7 日消费」算歪
+    const meaningful = (state?.rows || []).filter(isMeaningful);
+    const filledCount = meaningful.length || (s.filled_count ?? 0);
+    const last7 = meaningful.slice(-7).filter((r) => typeof r.spend === "number");
+    const weekSpend = last7.length
+      ? last7.reduce((a, r) => a + r.spend, 0)
+      : s.week_spend;
+    els.weekSpend.textContent = `¥ ${money(weekSpend)}`;
+    els.filledCount.textContent = `${filledCount} 天`;
     els.accountGrid.innerHTML = accountKeys()
       .map((k) => {
         const meta = metaOf(k);
@@ -165,7 +193,7 @@
 
   function renderRows() {
     const rows = visibleRows();
-    const latestRow = state?.summary?.latest_row;
+    const latestRow = effectiveLatest()?.row;
     const yearEmpty = (state?.summary?.filled_count ?? 0) === 0;
     els.emptyHint.hidden = rows.length > 0;
     els.emptyHint.textContent = yearEmpty ? "这一年还没有记录" : "没有匹配的记录";
