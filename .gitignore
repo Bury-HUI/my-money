@@ -6,3 +6,5 @@ watch.pid
 __pycache__/
 *.pyc
 mini_path.txt
+bothway.py
+bothway_last.json
