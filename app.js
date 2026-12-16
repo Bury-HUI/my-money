@@ -4,6 +4,8 @@
     微信: { short: "微信", color: "var(--wx)" },
     支付宝: { short: "支付宝", color: "var(--ali)" },
     工商银行: { short: "工商", color: "var(--icbc)" },
+    工商VISA: { short: "VISA", color: "var(--visa)" },
+    招商万事达: { short: "万事达", color: "var(--master)" },
     农村信用社: { short: "农信", color: "var(--rcu)" },
     中国农业银行: { short: "农行", color: "var(--abc)" },
     现金: { short: "现金", color: "var(--cash)" },
